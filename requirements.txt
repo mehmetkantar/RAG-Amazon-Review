@@ -1,0 +1,27 @@
+# RAG Pipeline Assessment - Pinned Dependencies for Reproducibility
+
+# Vector Database
+chromadb==0.4.15
+
+# Embedding Model & Transformers
+sentence-transformers==2.2.2
+transformers==4.34.0
+torch>=2.0.0
+
+# Numerical Computing
+numpy==1.24.3
+scikit-learn==1.3.0
+
+# Data Processing
+pandas==2.0.3
+tqdm==4.65.0
+
+# HTTP & File Handling
+requests==2.31.0
+urllib3==2.0.4
+
+# CLI Interface
+click==8.1.7
+
+# Reproducibility seed support
+random2==1.0.1
